@@ -1,0 +1,6 @@
+{
+  "name": "Cognitive Edge",
+  "description": "A high-performance preparation blueprint designed for focused learning and exam strategy mapping.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
